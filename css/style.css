@@ -1,0 +1,20 @@
+:root{
+  --bg:#f6eee3;
+  --accent:#6b2e2e;
+  --panel:#fff7f0;
+}
+*{box-sizing:border-box;font-family:Inter,ui-sans-serif,system-ui,Arial}
+body{margin:0;background:linear-gradient(180deg,var(--bg),#fff);color:#2b2b2b}
+main{max-width:1100px;margin:28px auto;padding:20px}
+h1{margin:0 0 12px;font-family:serif;color:var(--accent)}
+#game{display:flex;gap:18px}
+#canvas-container{width:800px;height:640px;background:linear-gradient(180deg,#fffdfa,#f5efe6);border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.12);overflow:hidden}
+#ui{width:260px}
+#status{background:var(--panel);padding:12px;border-radius:8px;margin-bottom:12px;box-shadow:inset 0 1px 0 rgba(255,255,255,0.6)}
+#controls{display:flex;flex-direction:column;gap:8px}
+button{padding:8px;border-radius:6px;border:1px solid rgba(0,0,0,0.08);background:linear-gradient(#fff,#f7f2ea);cursor:pointer}
+button:active{transform:translateY(1px)}
+.credits{font-size:13px;color:#666;margin-top:14px}
+
+/* Small board responsive */
+@media(max-width:980px){main{padding:12px}#game{flex-direction:column}#canvas-container{width:100%;height:480px}}
